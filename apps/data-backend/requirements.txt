@@ -1,0 +1,23 @@
+# API framework
+fastapi
+uvicorn[standard]
+
+# Database
+psycopg[binary]~=3.2.10
+pgvector~=0.2.5
+
+# Semantic search
+sentence-transformers
+langchain
+langchain-core~=0.3.77
+langchain-openai~=0.3.34
+langchain-community
+langchain-huggingface
+langchain-postgres
+
+# Config and environment
+python-dotenv~=1.1.1
+
+# Data ingestion
+pandas~=2.3.3
+python-multipart
